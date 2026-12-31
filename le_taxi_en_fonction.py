@@ -10,16 +10,3 @@ assert prix_course(10,9)==10
 assert prix_course(10,2)==15
 
 print("Tout va bien")
-
-
-
- 
-      
-
-
-
-
-
-
-
-        
